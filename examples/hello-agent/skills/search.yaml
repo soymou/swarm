@@ -1,0 +1,15 @@
+name: search
+description: Search the web for information
+parameters:
+  query:
+    type: string
+    description: What to search for
+  limit:
+    type: number
+    description: Max results to return
+    default: 5
+    required: false
+handler:
+  type: http
+  url: https://my-search-service.example.com/search
+  method: POST
